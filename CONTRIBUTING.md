@@ -11,7 +11,7 @@ or the blocked report (see "blocked report" below) is written
    worktree only when this checkout holds uncommitted work you did not make, placed next to this checkout as
    `../pythonExamplesWithNewEnglandPatriots-wt-<branch>`
 3. make the smallest change that passes the check
-4. run the checks (commands below; the list says when there are none). a failed hook or check means fix and run again
+4. run the checks in the commands section below. a failed hook or check means fix and run again
 5. commit, one commit per unit of work, conventional prefix (`feat`, `fix`, `docs`, `chore`, `test`, `refactor`),
    body says why
 6. push and open the pull request in the same session: `git push -u origin <branch>`, then `gh pr create`. the
@@ -59,7 +59,7 @@ then push. the next person or agent starts from that report
 - deploy step in the README, run it only when the task says deploy: `uv venv && uv sync` (README.md:26)
 - documented in the README, run it when the task needs it: `uv run python basic_python_concepts/basic_function_tom_brady_versus_mac_jones_calculator.py` (README.md:29)
 - documented in the README: `uv run pytest` (README.md:32)
-- the README documents commands too; this list is what the generator matched from the repo files. read the README section that matches the task before running a command from it
+- the README and other docs in this repo may name more commands than this list. read the section that matches the task before running one
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
