@@ -18,6 +18,8 @@ file i/o, regular expressions, and object-oriented programming.
 
 ```bash
 # install uv if not present
+
+Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # create venv and install deps
@@ -46,18 +48,18 @@ datasets/                    -- 2004 patriots rosters, box scores, statlines
 
 ## topics covered
 
-| topic | file |
-|-------|------|
-| functions | basic_function_tom_brady_versus_mac_jones_calculator.py |
-| exceptions | basic_function_exception_logging_hello_world_input_wr_name.py |
-| loops + dicts | basic_loops_dictionaries_patriots_legends.py |
-| libraries | basic_packages_cowsay_what_does_the_foxboro_fox_say.py |
-| file i/o | basic_example_working_with_files_players.py |
-| testing | basic_test_calculator.py |
-| regex | python_regex/ |
-| oop | object_oriented_programming/ |
-| command line args | basic_command_line_arguments_goat.py |
-| statistics | libraries_2_statistics_2023_patriots_qb_shuffle.py |
+| topic             | file                                                          |
+| ----------------- | ------------------------------------------------------------- |
+| functions         | basic_function_tom_brady_versus_mac_jones_calculator.py       |
+| exceptions        | basic_function_exception_logging_hello_world_input_wr_name.py |
+| loops + dicts     | basic_loops_dictionaries_patriots_legends.py                  |
+| libraries         | basic_packages_cowsay_what_does_the_foxboro_fox_say.py        |
+| file i/o          | basic_example_working_with_files_players.py                   |
+| testing           | basic_test_calculator.py                                      |
+| regex             | python_regex/                                                 |
+| oop               | object_oriented_programming/                                  |
+| command line args | basic_command_line_arguments_goat.py                          |
+| statistics        | libraries_2_statistics_2023_patriots_qb_shuffle.py            |
 
 ---
 

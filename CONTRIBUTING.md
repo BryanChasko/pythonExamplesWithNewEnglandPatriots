@@ -56,8 +56,8 @@ then push. the next person or agent starts from that report
 
 - python format and lint: `ruff format . && ruff check .` (pyproject.toml:19)
 - python tests: `pytest -q` (pyproject.toml:8)
-- setup or build, documented in the README: `uv venv && uv sync` (README.md:24)
-- setup or build, documented in the README: `uv run python basic_python_concepts/basic_function_tom_brady_versus_mac_jones_calculator.py` (README.md:27)
+- deploy step in the README, run it only when the task says deploy: `uv venv && uv sync` (README.md:24)
+- documented in the README, run it when the task needs it: `uv run python basic_python_concepts/basic_function_tom_brady_versus_mac_jones_calculator.py` (README.md:27)
 - documented in the README: `uv run pytest` (README.md:30)
 - the README documents commands too; this list is what the generator matched from the repo files. read the README section that matches the task before running a command from it
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
