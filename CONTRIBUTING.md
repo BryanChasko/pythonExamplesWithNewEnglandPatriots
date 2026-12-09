@@ -59,6 +59,7 @@ then push. the next person or agent starts from that report
 - setup or build, documented in the README: `uv venv && uv sync`
 - setup or build, documented in the README: `uv run python basic_python_concepts/basic_function_tom_brady_versus_mac_jones_calculator.py`
 - documented in the README: `uv run pytest`
+- the README documents commands too; this list is what the generator matched from the repo files. read the README section that matches the task before running a command from it
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
