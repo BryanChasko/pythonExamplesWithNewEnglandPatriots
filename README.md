@@ -18,8 +18,6 @@ file i/o, regular expressions, and object-oriented programming.
 
 ```bash
 # install uv if not present
-
-Contributor rules and the command list: [CONTRIBUTING.md](CONTRIBUTING.md).
 curl -LsSf https://astral.sh/uv/install.sh | sh
 
 # create venv and install deps
